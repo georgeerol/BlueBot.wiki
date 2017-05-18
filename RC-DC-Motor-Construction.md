@@ -4,8 +4,7 @@
 # ![Motors Frame](https://github.com/fouliex/AndroidRcCar/blob/master/resources/images/MotorFrame.JPG)
 
 #### DC Motor Field Poles
-* Composes of Pole Core and Pole shoe. Each pole generates magnetic flux when the corresponding winding is energized. Poles are built from a thin lamination of steel. Poles ensure that max flux is available
-when interacting with large surface area of rotor as it spins
+* Composes of Pole Core and Pole shoe. Each pole generates magnetic flux when the corresponding winding is energized. Poles are built from a thin lamination of steel and ensure that max flux is available when interacting with a large surface area of the rotor as it spins.
 # ![Field Poles](https://github.com/fouliex/AndroidRcCar/blob/master/resources/images/FieldPoles.JPG)
 
 #### DC Motor Field Pole Winding
